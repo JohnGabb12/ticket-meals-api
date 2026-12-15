@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 @RestControllerAdvice
 public class MealNotFoundAdvice {
 
-    @ExceptionHandler(MealNotFoundAdvice.class)
+    @ExceptionHandler(MealNotFoundException.class)
     @ResponseStatus(HttpStatus.NOT_FOUND)
-    String mealNotFoundHandler(MEalNotFoundException exception) { return exception.getMessage(); }
+    String mealNotFoundHandler(MealNotFoundException exception) { return exception.getMessage(); }
 }
